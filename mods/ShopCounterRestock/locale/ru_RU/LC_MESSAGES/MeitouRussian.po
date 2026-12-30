@@ -1,0 +1,121 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Missing item"
+msgstr "Недостающий пункт"
+
+msgid "Waiting: counter unavailable or no longer eligible."
+msgstr "Ожидание: счетчик недоступен или больше не имеет права."
+
+msgid "Waiting: add items to this counter's whitelist."
+msgstr "Ожидание: добавьте элементы в белый список этого счетчика."
+
+msgid "Targets met: all whitelisted items are stocked."
+msgstr "Цели выполнены: все объекты, включенные в белый список, хранятся."
+
+msgid "Waiting: no usable player storage found in this outpost."
+msgstr "Ожидание: в этом форпосте не найдено полезного хранилища игроков."
+
+msgid "Restock disabled."
+msgstr "Перезагрузка инвалидов."
+
+msgid "Waiting: worker unavailable or in combat."
+msgstr "Ожидание: рабочий недоступен или в бою."
+
+msgid "Item removed. Carried goods remain with the worker."
+msgstr "Пункт удален. Перевозимые товары остаются у работника."
+
+msgid "Enter a target quantity from 1 to 10000."
+msgstr "Введите целевое количество от 1 до 10000."
+
+msgid "Whitelist updated. Targets count individual units."
+msgstr "Белый список обновлен. Цели рассчитывают отдельные единицы."
+
+msgid "Assign a worker and whitelist at least one item first."
+msgstr "Назначьте работника и белый список, по крайней мере, один пункт в первую очередь."
+
+msgid "Restock enabled. Worker Jobs must be on."
+msgstr "Восстановление включено. Рабочие места должны быть на."
+
+msgid "Select a worker to assign shop counter restocking."
+msgstr "Выберите работника, чтобы назначить пополнение счетчика магазина."
+
+msgid "Restock assigned. Add items to the whitelist."
+msgstr "Перезагрузка назначена. Добавьте элементы в белый список."
+
+msgid "Worker assignment updated. Enable restock when ready."
+msgstr "Рабочее задание обновлено. Пополняйте запасы, когда будете готовы."
+
+msgid "Worker reassigned to another counter."
+msgstr "Работник переназначен на другую стойку."
+
+msgid "Restock restored from save."
+msgstr "Восстанавливается из сбережений."
+
+msgid "Restock assignment removed from Jobs panel."
+msgstr "Задание на перезагрузку удалено из панели вакансий."
+
+msgid "Restock assigned to "
+msgstr "Резервуар, предназначенный для "
+
+msgid "Paused: counter unreachable. Check doors and resume."
+msgstr "Приостановлено: счетчик недостижим. Проверьте двери и возобновите."
+
+msgid "Waiting: assigned worker is unloaded or unavailable."
+msgstr "Ожидание: назначенный работник разгружен или недоступен."
+
+msgid "Waiting: enable worker Jobs."
+msgstr "Ожидание: включите задания у работника."
+
+msgid "Fetching "
+msgstr "приманка "
+
+msgid "Delivering "
+msgstr "доставка "
+
+msgid "Shop counter restock - "
+msgstr "Пополнение прилавка — "
+
+msgid "Unassigned"
+msgstr "неназначенный"
+
+msgid "Assigned worker"
+msgstr "Назначенный работник"
+
+msgid "Assign"
+msgstr "Назначать"
+
+msgid "Search all items by name or ID"
+msgstr "Поиск всех элементов по имени или идентификатору"
+
+msgid "Counter whitelist (target units)"
+msgstr "Контр-белый список (целевые единицы)"
+
+msgid "Target:"
+msgstr "Цель:"
+
+msgid "Add / update"
+msgstr "Добавить/обновить"
+
+msgid "Set target"
+msgstr "Установить цель"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Disable restock"
+msgstr "Пополнить запасы инвалидов"
+
+msgid "Enable restock"
+msgstr "Пополнять запасы"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Shop counter restock"
+msgstr "Пополнение прилавка"
+
+msgid "items found"
+msgstr "найдено предметов"

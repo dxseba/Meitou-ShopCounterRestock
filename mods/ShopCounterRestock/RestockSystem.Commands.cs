@@ -91,7 +91,7 @@ internal sealed partial class RestockSystem
         config.Status = config.Items.Count == 0
             ? "Restock assigned. Add items to the whitelist."
             : "Worker assignment updated. Enable restock when ready.";
-        world.Post($"Restock assigned to {cold.Name}.");
+        world.Post((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Пополнение запасов поручено персонажу {cold.Name}." : $"Restock assigned to {cold.Name}."));
     }
 
     void Give(World world, int slot, CharacterCold cold, string counter)

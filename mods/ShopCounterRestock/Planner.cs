@@ -59,7 +59,7 @@ internal static class Planner
             full ??= item;
         }
 
-        return full is null ? null : Step.Wait($"Waiting: counter has no room for {system.Catalog.NameOf(full)}.");
+        return full is null ? null : Step.Wait((global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Ожидание: на прилавке нет места для товара «{system.Catalog.NameOf(full)}»." : $"Waiting: counter has no room for {system.Catalog.NameOf(full)}."));
     }
 
     static Step Fetch(World world, RestockSystem system, int slot, CharacterCold cold, Place counter, List<(string Item, int Missing)> shortfalls)
@@ -73,7 +73,7 @@ internal static class Planner
         {
             if (missing - Cargo.Carried(cold, item) <= 0)
             {
-                why ??= $"Waiting: worker already carries the needed {system.Catalog.NameOf(item)}.";
+                why ??= (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Ожидание: у работника уже есть нужный товар «{system.Catalog.NameOf(item)}»." : $"Waiting: worker already carries the needed {system.Catalog.NameOf(item)}.");
                 continue;
             }
 
@@ -90,11 +90,11 @@ internal static class Planner
     {
         string name = system.Catalog.NameOf(item);
         var holding = storages.Where(s => Cargo.InStorage(s.Storage, item) > 0).ToList();
-        if (holding.Count == 0) return (null, $"Waiting: no {name} in storage.");
+        if (holding.Count == 0) return (null, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Ожидание: на складе нет товара «{name}»." : $"Waiting: no {name} in storage."));
 
         var usable = holding.Where(s => !system.Cooling(world, s.Id)).ToList();
-        if (usable.Count == 0) return (null, $"Waiting: storage with {name} is blocked or unreachable.");
-        if (!Cargo.WorkerHasRoom(cold, usable[0].Storage, item)) return (null, $"Waiting: worker has no cargo space for {name}.");
+        if (usable.Count == 0) return (null, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Ожидание: нет доступа к складу с товаром «{name}»." : $"Waiting: storage with {name} is blocked or unreachable."));
+        if (!Cargo.WorkerHasRoom(cold, usable[0].Storage, item)) return (null, (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"Ожидание: у работника нет места для товара «{name}»." : $"Waiting: worker has no cargo space for {name}."));
 
         var nearest = usable.MinBy(s => Vector3.DistanceSquared(s.Position, at))!;
         return (new Step(nearest, true, item, null), "");

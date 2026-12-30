@@ -31,6 +31,7 @@ public sealed class ShopCounterRestockMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var counters = CounterRecords(context.Data);
         var catalog = new ItemCatalog(context.Data);
         context.AddJobType(JobType, "Shop counter restock");
